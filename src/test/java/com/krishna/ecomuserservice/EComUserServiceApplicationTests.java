@@ -1,0 +1,13 @@
+package com.krishna.ecomuserservice;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class EComUserServiceApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}

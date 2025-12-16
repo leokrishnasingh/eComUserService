@@ -1,0 +1,14 @@
+package com.krishna.ecomuserservice.dtos;
+
+import com.krishna.ecomuserservice.models.User;
+import lombok.Data;
+
+@Data
+public class UserDto {
+    private String email;
+    private String firstName;
+    private String lastName;
+    private String password;
+
+
+}
